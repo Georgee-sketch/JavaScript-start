@@ -1,9 +1,72 @@
 
+
+// const numbers = [1, 2, 3, 4, 5, 6,]
+
+// numbers.map((numbers)) => {
+
+// }
+
+
+
+
+
+
+
+
+
+
+
+// const fruit = ["banana", "manadrini", "apple", "pineapple", "jemalis msxali"]
+// for (let i = 0; fruit.length > i; i++){
+//     console.log(fruit[i])
+// }
+
+const numbers = [8, 16, 24, 30, 40, 67]
+  let answer = 0;
+
+  numbers.map((numb) => {
+    answer = answer + numb;
+ }
+) 
+
+console.log(answer, "answer")
+
+let sum = 0;
+
+for (let i = 0; numbers.length > i; i++){
+    sum = sum + numbers[i]
+}
+
+console.log(sum, "sum")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 // const student = {
 //     name: "jemali",
 //     surname: "beridze",
 //     scr: 89,
 // };
+
+
+// const fruits = ["banana", "apple", "pineaple", "pie"];
+
+// for (let i = 0; fruits.length > i; i++) {
+    // console.log(fruits[i]);
+// }
+
 
 // function checkScore(score){
 //     if(score < 0){
@@ -41,27 +104,34 @@
 
 // console.log(product)
 
-const viewer = {
-    name: "გიორგი",
-    age: 15,
-    hasTicket: true,
-    withParent: false,
-};
 
-const movie = {
-    title: "ღამის მცველი",
-    ageLimit: 16
-};
 
-if(viewer.hasTicket = false){
-    console.log("გიორგი, ჯერ ბილეთი შეიძინე")
-} else if(viewer.hasTicket = true, viewer.withParent = false, viewer.age < 16){
-    console.log("ბოდიში, ფილმი „ღამის მცველი“ 16+ არის")
-} else {
-    console.log("კეთილი იყოს შენი მობრძანება, გიორგი! სასიამოვნო ყურებას გისურვებ")
-}
 
-console.log(viewer)
+// const numbers = [12, 12, 14, 15]
+
+
+
+// const viewer = {
+//     name: "გიორგი",
+//     age: 15,
+//     hasTicket: true,
+//     withParent: false,
+// };
+
+// const movie = {
+//     title: "ღამის მცველი",
+//     ageLimit: 16
+// };
+
+// if(viewer.hasTicket = false){
+//     console.log("გიორგი, ჯერ ბილეთი შეიძინე")
+// } else if(viewer.hasTicket = true, viewer.withParent = false, viewer.age < 16){
+//     console.log("ბოდიში, ფილმი „ღამის მცველი“ 16+ არის")
+// } else {
+//     console.log("კეთილი იყოს შენი მობრძანება, გიორგი! სასიამოვნო ყურებას გისურვებ")
+// }
+
+
 
 
 
