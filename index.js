@@ -1,43 +1,26 @@
 
+const user = {
+  name: "shota",
+  gvari: "xaxutaishvili",
+  email: "something@gmail.com",
+  password: "paroliparoli"
+}
+ 
 
-// const numbers = [1, 2, 3, 4, 5, 6,]
+const emailInput = document.getElementById("emailInput")
+const passwordInput = document.getElementById("passwordInput")
 
-// numbers.map((numbers)) => {
+function check(){
+  const emailValue = emailInput.value;
+  const passwordValue = passwordInput.value
 
-// }
-
-
-
-
-
-
-
-
-
-
-
-// const fruit = ["banana", "manadrini", "apple", "pineapple", "jemalis msxali"]
-// for (let i = 0; fruit.length > i; i++){
-//     console.log(fruit[i])
-// }
-
-const numbers = [8, 16, 24, 30, 40, 67]
-  let answer = 0;
-
-  numbers.map((numb) => {
-    answer = answer + numb;
- }
-) 
-
-console.log(answer, "answer")
-
-let sum = 0;
-
-for (let i = 0; numbers.length > i; i++){
-    sum = sum + numbers[i]
+  if(emailValue === user.email && passwordValue === user.password){
+    document.getElementById("hello").innerHTML = "Login successful"
+  }else{
+    document.getElementById("hello").innerHTML = "wrong password"
+}
 }
 
-console.log(sum, "sum")
 
 
 
@@ -54,107 +37,49 @@ console.log(sum, "sum")
 
 
 
-// const student = {
-//     name: "jemali",
-//     surname: "beridze",
-//     scr: 89,
-// };
 
 
-// const fruits = ["banana", "apple", "pineaple", "pie"];
 
-// for (let i = 0; fruits.length > i; i++) {
-    // console.log(fruits[i]);
+
+// function Add(a, b) {
+//   return a + b;
 // }
 
+// const value = Add(5, 12);
+// console.log("value", value);
 
-// function checkScore(score){
-//     if(score < 0){
-//         console.log(student.name, student.surname,"F - you failed")
-//     } else if(score >= 0 && score <= 50){
-//         console.log(student.name, student.surname,"E - you failed")
-//     } else if(score >= 50 && score <= 70){
-//         console.log(student.name, student.surname,"C - you failed")
-//     } else if(score >= 70 && score <= 90){
-//         console.log(student.name, student.surname,"B - you did great")
-//     } else (score > 90);{
-//         console.log(student.name, student.surname,"A - YOU PASSED!")
-//     }
+// function minus(a, b) {
+//   return a - b;
 // }
 
-// checkScore(student.scr)
+// const min = minus(4, 10);
+// console.log("min", min);
 
-
-// const product = {
-//     title: "უსადენო ყურსასმენი",
-//     price: 150,
-//     inStock: false,
-//     quantity: 3
+// function Multiply(a, b) {
+//   return a * b;
 // }
 
+// const mult = Multiply(5, 5);
 
-//     if(product.inStock = false){
-//         console.log("პროდუქტი ამოიწურა")
-//     }
-//     if(product.inStock = true && product.quantity > 0 && product.quantity <= 5){
-//         console.log("იჩქარე! დარჩა მხოლოდ 3 ცალი")
-//     } else if (product.inStock = true && product.quantity > 5){
-//         console.log("პროდუქტი ხელმისაწვდომია")
-//     }
+// console.log("mult", mult);
 
-// console.log(product)
-
-
-
-
-// const numbers = [12, 12, 14, 15]
-
-
-
-// const viewer = {
-//     name: "გიორგი",
-//     age: 15,
-//     hasTicket: true,
-//     withParent: false,
-// };
-
-// const movie = {
-//     title: "ღამის მცველი",
-//     ageLimit: 16
-// };
-
-// if(viewer.hasTicket = false){
-//     console.log("გიორგი, ჯერ ბილეთი შეიძინე")
-// } else if(viewer.hasTicket = true, viewer.withParent = false, viewer.age < 16){
-//     console.log("ბოდიში, ფილმი „ღამის მცველი“ 16+ არის")
-// } else {
-//     console.log("კეთილი იყოს შენი მობრძანება, გიორგი! სასიამოვნო ყურებას გისურვებ")
+// function divide(a, b) {
+//   return a / b;
 // }
 
+// const div = divide(30, 3);
 
+// console.log("div", div);
 
 
 
-//  function  checkScore(scr){    
-//   if (scr < 0){
-//     console.log(student.name, student.surname, "შეფასება : F")
-// } else if (scr >= 51 && scr <= 60){
-//     console.log(student.name, student.surname, "შეფასება : E")
-// } else if (scr >= 61 && scr <= 70){
-//     console.log(student.name, student.surname, "შეფასება : D")
-// } else if (scr >= 71 && scr <= 80){
-//     console.log(student.name, student.surname, "შეფასება : C")
-// } else if(scr >= 81 && scr <= 90){
-//     console.log(student.name, student.surname, "შეფასება : B")
-// } else if(scr >= 91 && scr <= 100){
-//     console.log(student.name, student.surname, "შეფასება : A")
-// }
-//  }
+// // key word.    //function name.    //params
+// //    function       Add()             ()
 
-//  checkScore(15)
 
 
 
+// let str = "jemalityelmishvili"
 
 
 
@@ -162,251 +87,87 @@ console.log(sum, "sum")
 
 
 
-// const school = {
-//     name: "jemalis sajaro skola",
-//     students: 5329,
-//     teachers: 163,
-//     security: 50,
-//     isSajaro: true
-// };
 
-// const student = {
-//     name: "jemali",
-//     age: 127,
-//     education: "umaglesi",
-//     isStudent: true
-// };
 
-// const teacher = {
-//     name: "anzori",
-//     age: 8,
-//     chabarebuli: "suxos universiteti",
-//     isTeacher: true
-// };
 
-// console.log(student.name);
 
+// console.log("suxo");
 
-// const Car = {
-//     name: "Mercedes",
-//     model: "cls 63",
-//     ProdYear: 2013,
-//     hasTurbo: true,
-//     sayVroom: () => console.log("VROOOOM")
-// }
+// window.alert(`this is an alert!`); this makes an alert on top of the website
+// window.alert(`jemali movida`); this one too
 
-// console.log(Car.sayVroom())
+// document.getElementById(`p1`).textContent = 'hello';
+// document.getElementById('p2').textContent = `suxo`;
+// document.getElementById(`p3`).textContent = `jemali`;
 
-// Car.name = "Bmw"
+// this one connects to the specified id and can change its contents based on what you type in it
+// variables oh no
 
-// delete Car.model
+// let x = 123;
+// console.log(x)
 
-// Car.ProdYear = "2008"
+// let age = 28;
+// let price = 10.99;
+// let gpa = 2.1;
 
+// let firstName = "jemali";
+// let favoriteFoood = "pizza";
+// let email = "suxo@gmail.com";
 
-// const user = {
-//     name: "giorgi",
-//     lastname: "abashidze",
-//     age: 16,
-//     email: "jemali@gmail.com",
-//     isStudent: false,
-//     sayHello: ()=> console.log("hello jorji")
-// }
+// console.log(typeof firstName)
+// console.log(`your name is ${firstName}`)
+// console.log(`you like ${favoriteFoood}`)
+// console.log(`your email is ${email}`)
 
-// console.log(user.sayHello());
-
-// const object = {
-//     key : "value"
-// }
-
-
-
-
-// function checkweather(temp){
-//     if(temp < 0){
-//         console.log("its really cold")
-//     } else if(temp >= 0 && temp <= 15){
-//         console.log("its cold")
-//     } else if(temp >= 15 && temp <= 25){
-//         console.log("its kinda warm")
-//     } else if(temp > 25){
-//         console.log("ITS HOT IN HERE")
-//     }
-// }
-
-// checkweather(26)
-
-
-
-
-
-// const saati = 1
-
-
-// if(saati >= 12 && saati <= 19){
-//     console.log("shua dge mshvidobisa")
-// } else if (saati >= 20 && saati <= 24){
-//     console.log("sagamo mshvidobisa")
-// }  else {
-//     console.log("dila mshvidobisa")
-// }
-
-
-
-
-
-
-// a = 17;
-// b = 17;
-
-// if(a < b){
-//     console.log("B metia")
-// } if(a > b){
-//     console.log("a metia")
-// } else if(a == b){
-//     console.log("orive ricxvi tolia")
-// }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// let Number = 1
-
-// if(Number < 0){
-//     console.log("uaryofiti")
-// } else{
-//     console.log("dadebiti")
-// }
-
-
-
-// let Age = 20
-
-// const student = true
-
-// if(student < Age){
-//     console.log("tqven xart arasrulwlovani")
-// } else{
-//     console.log("tqven xart srulwlovani")
-// }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// let ticke = 20
-
-// const pensioner = false
-// const stundenti = true
-
-// if(pensioner || stundenti){
-//     ticketprice = 15
-// } else{
-//     console.log("ar gaqvs fasdakleba simon")
-// }
-
-
-
-
-
-
-
-
-
-
-
-
-
-// funcqcia 
-
-
-// function checkErovneba(Erovneba){
-//     if (Erovneba == true){
-//         console.log("Qartvelia simon")
-//     } else {
-//         console.log("ar aris qartveli")
-//     }
-// }
-
-// checkErovneba(false)
-
-
-
-
-// function checkWeather(mnishvneloba){
-//     if (mnishvneloba == true){
-//         console.log("kai amindia");
-//     } else {
-//         console.log("bandzi amindia");
-//     }
-// }
-
-// checkWeather(false)
-
-
-
-
-// function checkage(){
-//     if (age > 18){
-//         console.log("adult");
-//     } else {
-//         console.log("underage");
-//     }
-// }
-
-// checkage(15);
-
-
-
-// let city = "tbilisi";
-// let temperature =  18;
-// let isRaining = true;
-// let tenianoba = "65%";
-
-// console.log(temperature + "°C")
-// console.log(temperature + "°C" + " " + tenianoba)
-// console.log ("18" - "8")
-// console.log(isRaining + 1)
-// console.log(temperature == "18")
-
-
-// let name = "jemali";
-
-// let surname = "tyemlishvili";
-
-// console.log(name, surname);
-
+// let online = false;
+// let forSale = true;
 // let isStudent = true;
 
+// console.log(`bro is online: ${online}`)
+// console.log(`is this car for sale: ${forSale}`)
+// console.log(`Enrolled: ${isStudent}`)
 
-// if (5 == "5") {
-//     console.log("true")
-// } else {
-//     console.log("false")
-// }
+// console.log(typeof age)
+// console.log(`you are ${age} years old`) this one lets you insert the value of age into the output
+// console.log(`the price is $${price}`)
+// console.log(`your gpa is: ${gpa}`)
+
+// let fullName = "Suxo manjalishvili"
+// let age = 23;
+// let isStudent = true;
+
+// document.getElementById("p1").textContent = `your name is ${fullName}`;
+// document.getElementById("p2").textContent = `you are ${age} years old`;
+// document.getElementById("p3").textContent = `Enrolled: ${isStudent}`;
+
+// operators
+
+// let students = 30;
+
+// students = students + 1
+// students = students - 1
+// students = students * 2;
+// students = students / 2;
+// students = students % 2;
+// let extraStudents = students % 3;
+
+// students += 3;
+// students -= 1;
+// students *= 2;
+
+// students++;
+// students--;
+
+// console.log(students);
+
+/*
+    operator presendence
+    1. parenthesis ()
+    2. exponents **
+    3. multiplication and division and modules % / *
+    4. addition and subtraction + -
+*/
+
+// let result = 6 / 128;
+
+// console.log(result)

@@ -3,11 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="index.js">
+    <title>my website for js</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-<body>
-
+<body class="bg-blue-500">
+   
+    <section class="w-[320px] h-[350px] flex justify-center items-center flex-col gap-6 bg-white rounded-2xl">
+        <h1 id="hello" class="text-3xl font-semibold">Hello</h1>
+        <p>Sign Up to Get Started</p>
+        <div class="flex flex-col justify-center items-center w-[250px] h-[200px] gap-6">
+            <input  class="w-[250px] h-[50px]"  id="emailInput" type="email" placeholder="Email Address">
+            <input class="w-[250px] h-[50px]"  id="passwordInput" type="password" placeholder="Password">
+            <button class="w-[250px] h-[30px]" onclick="check()">Login</button>
+        </div>
+    </section>
+   
+   
 </body>
+ <script src="index.js"></script>
 </html>
