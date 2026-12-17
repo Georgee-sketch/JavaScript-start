@@ -1,25 +1,72 @@
 
-const user = {
-  name: "shota",
-  gvari: "xaxutaishvili",
-  email: "something@gmail.com",
-  password: "paroliparoli"
-}
+// const user = {
+//   name: "shota",
+//   gvari: "xaxutaishvili",
+//   email: "something@gmail.com",
+//   password: "paroliparoli"
+// }
  
 
-const emailInput = document.getElementById("emailInput")
-const passwordInput = document.getElementById("passwordInput")
+// const emailInput = document.getElementById("emailInput")
+// const passwordInput = document.getElementById("passwordInput")
 
-function check(){
-  const emailValue = emailInput.value;
-  const passwordValue = passwordInput.value
+// function check(){
+//   const emailValue = emailInput.value;
+//   const passwordValue = passwordInput.value
 
-  if(emailValue === user.email && passwordValue === user.password){
-    document.getElementById("hello").innerHTML = "Login successful"
-  }else{
-    document.getElementById("hello").innerHTML = "wrong password"
-}
-}
+//   if(emailValue === user.email && passwordValue === user.password){
+//     document.getElementById("hello").innerHTML = "Login successful"
+//   }else{
+//     document.getElementById("hello").innerHTML = "wrong password"
+// }
+// }
+
+
+// increaseBtn.onclick = function(){
+//   count++;
+//   countLabel.textContent = count;
+// }
+
+// decreaseBtn.onclick = function(){
+//   count--;
+//   countLabel.textContent = count;
+// }
+
+// resetBtn.onclick = function(){
+//   count = 0;
+//   countLabel.textContent = count;
+// }
+
+// simple way to do it with one function instead of three
+
+
+// const decreaseBtn = document.getElementById(`decreaseBtn`);
+// const reset = document.getElementById(`resetBtn`);
+// const increaseBtn = document.getElementById(`increaseBtn`);
+// const countLabel = document.getElementById(`countLabel`);
+
+
+// let count = 0;
+
+// function doSomething(button){
+//   if(button.target.id === "increaseBtn"){
+//     count++;
+//     countLabel.textContent = count;
+//   }else if(button.target.id === "decreaseBtn"){
+//     count--;
+//     countLabel.textContent = count;
+//   }else if(button.target.id === "resetBtn"){
+//     count = 0;
+//     countLabel.textContent = count;
+//   }
+// }
+
+// btnContainer.onclick = doSomething;
+
+
+
+
+
 
 
 
