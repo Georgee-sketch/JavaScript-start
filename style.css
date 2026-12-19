@@ -9,7 +9,32 @@
 }
 
 
-#countLabel{
+body{
+    text-align: center;
+}
+
+#myButton{
+    font-size: 3em;
+    padding: 14px 26px;
+    border-radius: 30px;
+    border: none;
+    background-color: green;
+    color: black;
+
+    &:hover{
+        background-color: black;
+        color: green;
+    }
+}
+
+.myLabels{
+    font-size: 3em;
+    background-color: rgb(199, 226, 250);
+    border-radius: 50%;
+}
+
+
+/* #countLabel{
     display: block;
     text-align: center;
     font-size: 10em;
@@ -36,4 +61,4 @@
             border: 2px solid white;
         }
     }
-}
+} */

@@ -64,22 +64,127 @@
 // btnContainer.onclick = doSomething;
 
 
+// function taxiFare(km, hour){
+//   let price = 0;
+
+//   let kmFixedPrice = 5;
+
+//   let checkedKm = km - 5
+//   price = price + 2;
+//   price = price + checkedKm * 0.7;
+//   price = price + kmFixedPrice;
+
+//   if(hour > 6 && hour < 23){
+//     return price;
+//   } else {
+//     return price * 1.2;
+//   }
+// }
+
+// console.log(taxiFare(8, 23));
+
+// const cart = [
+//   { name: "ყურსასმენი", price: 45, qty: 1 },
+//   { name: "USB კაბელი", price: 8.5, qty: 2 },
+//   { name: "მაუსი", price: 30, qty: 1 }
+// ];
+
+
+// const temperature = [12, 15, 9, 18, 21, 17, 14]
+// const days = ["ორშაბათი", "სამშაბათი", "ოთხშაბათი", "ხუთშაბათი", "პარასკევი", "შაბათი", "კვირა"]
+// const sum = temperature.reduce((acc, temperature) => acc + temperature, 0);
+
+
+// const average = sum / temperature.length;
+// const maxTemperature = Math.max(...temperature);
+// const warmerDay = days.filter((_, index) => temperature[index] > average);
+
+
+// console.log(`საშუალო ტემპერატურა კვირის განმავლობაში არის: ${average.toFixed(2)}°C`);
+// console.log(`კვირის ყველაზე მაღალი ტემპერატურა არის: ${maxTemperature}°C`);
+// console.log(`კვირის დღეები, როდესაც ტემპერატურა საშუალოზე მაღალი იყო: ${warmerDay.join(", ")}`);
+
+// const min = 50;
+// const max = 100;
+
+// let randomNum = Math.floor(Math.random() * (max - min)) + min;
+
+// console.log(randomNum)
+
+
+// random number generator
+// const myButton = document.getElementById(`myButton`);
+// const myLabel1 = document.getElementById(`myLabel1`);
+// const myLabel2 = document.getElementById(`myLabel2`);
+// const myLabel3 = document.getElementById(`myLabel3`);
+
+// const min = 10;
+// const max = 100;
+// let randomNum1;
+// let randomNum2;
+// let randomNum3;
+
+// myButton.onclick = function(){
+//     randomNum1 = Math.floor(Math.random() * max) + min;
+//     randomNum2 = Math.floor(Math.random() * max) + min;
+//     randomNum3 = Math.floor(Math.random() * max) + min;
+//     myLabel1.textContent = randomNum1;
+//     myLabel2.textContent = randomNum2;
+//     myLabel3.textContent = randomNum3;
+// }
 
 
 
+// let age = 13;
+
+// if(age >= 18){
+//     console.log(`you are old enough to enter jemalis house`)
+// }else{
+//     console.log(`you are small boy, must be 18+`)
+// }
+
+// let time = 14;
+
+// if(time < 12){
+//     console.log(`good morning`)
+// }else{
+//     console.log(`good afternoon bro`)
+// }
 
 
+// let isStudent = true;
 
+// if(isStudent){
+//     console.log(`You are a student`)
+// }else{
+//     console.log(`you are not a student`)
+// }
 
+let age = 100;
 
+if(age >= 18 && age <= 100){
+    console.log(`you are old enough to enter this site`)
+}else if(age < 0){
+    console.log(`your age cant be below 0`)
+}else if(age >= 100){
+    console.log(`wadi bebia daidzine`)
+}else{
+    console.log(`you must be 18+ to enter this site`)
+}
 
+// let hasLicense = true;
+ 
+// if(age >= 16){
+//     console.log(`you are old enough to drive`)
 
-
-
-
-
-
-
+//     if(hasLicense){
+//         console.log(`you have your license`)
+//     }else{
+//         console.log(`you do not have a license yet`)
+//     }
+// }else{
+//     console.log(`you must be 16+ to have a license`)
+// }
 
 
 
